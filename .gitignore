@@ -1,0 +1,37 @@
+# ===== Backend (Python) =====
+
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/env/
+backend/venv/
+backend/.env
+backend/*.sqlite3
+backend/*.db
+backend/*.egg-info/
+backend/*.egg
+
+# Upload directory in backend
+backend/uploaded_files/
+
+# ===== Frontend (React + Vite / Node.js) =====
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ===== General =====
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
